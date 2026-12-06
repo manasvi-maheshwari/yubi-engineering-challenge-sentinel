@@ -1,0 +1,37 @@
+services:
+  mongo:
+    image: mongo:7.0.16
+    restart: unless-stopped
+    volumes:
+      - sentinel-data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping')"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+  server:
+    build:
+      context: .
+      dockerfile: Dockerfile.server
+    environment:
+      PORT: 4000
+      NODE_ENV: production
+      CLIENT_ORIGIN: http://localhost:5173
+      MONGODB_URI: mongodb://mongo:27017/sentinel
+    ports:
+      - "4000:4000"
+    depends_on:
+      mongo:
+        condition: service_healthy
+  client:
+    build:
+      context: .
+      dockerfile: Dockerfile.client
+      args:
+        VITE_API_URL: http://localhost:4000/api
+    ports:
+      - "5173:4173"
+    depends_on:
+      - server
+volumes:
+  sentinel-data:
