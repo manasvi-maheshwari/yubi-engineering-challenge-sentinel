@@ -1,8 +1,8 @@
 # Problem 4 — AI Voice Agent Safety & Invariant Verification
 
-**Candidate Name:** [Full Name]  
-**Institution & Roll Identifier:** [College Name | Roll Number]  
-**GitHub Repository Link:** [Repository URL]  
+**Candidate Name:** Manasvi Maheshwari  
+**Institution & Roll Identifier:** VIT Bhopal University | 23BAI10157 
+**GitHub Repository Link:** https://github.com/manasvi-maheshwari/yubi-engineering-challenge-sentinel
 **Target Commit Hash:** [Commit SHA]
 
 ## 1. Problem Definition
