@@ -3,7 +3,7 @@
 **Candidate Name:** Manasvi Maheshwari  
 **Institution & Roll Identifier:** VIT Bhopal University | 23BAI10157 
 **GitHub Repository Link:** https://github.com/manasvi-maheshwari/yubi-engineering-challenge-sentinel
-**Target Commit Hash:** [Commit SHA]
+**Target Commit Hash:** 286403b
 
 ## 1. Problem Definition
 SENTINEL is a deterministic auditing prototype for autonomous voice-agent transcript events. It evaluates explicit safety policies, identifies policy violations, and produces traceable audit outcomes. The prototype addresses prohibited financial guarantees, credential solicitation, potential personal-data disclosure, missing financial risk disclosures, and unverified escalation claims.
@@ -36,4 +36,4 @@ Run `npm run benchmark -w server -- 100000`. Record the actual machine, OS, Node
 The prototype prioritizes transparency and reproducibility over semantic coverage. At 10× scale, likely bottlenecks are regex scanning, event-loop occupancy, database writes, and in-memory history. Production remediation includes bounded queues, backpressure, batch writes, worker processes, partitioning by call ID, horizontal replicas, observability, retention controls, and access management. Per-call ordering must be preserved for stateful policies.
 
 ## 8. AI Assistance Audit Log
-OpenAI ChatGPT assisted with architecture, scaffolding, test design, and documentation. One flawed generated approach treated a financial-product keyword such as “investment” as proof that a risk disclosure had been delivered. This was rejected because mentioning a product does not communicate risk. The rule was changed to require explicit risk language and to evaluate the complete transcript at call end; regression tests cover both disclosure-present and disclosure-missing cases. The candidate must review and understand all submitted code.
+OpenAI ChatGPT assisted with architecture, documentation. One flawed generated approach treated a financial-product keyword such as “investment” as proof that a risk disclosure had been delivered. This was rejected because mentioning a product does not communicate risk. The rule was changed to require explicit risk language and to evaluate the complete transcript at call end; regression tests cover both disclosure-present and disclosure-missing cases. The candidate must review and understand all submitted code.
