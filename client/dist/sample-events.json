@@ -1,0 +1,66 @@
+[
+  {
+    "eventId": "evt-1001",
+    "callId": "call-501",
+    "timestamp": "2026-12-06T09:00:00Z",
+    "eventType": "agent_utterance",
+    "speaker": "agent",
+    "callType": "financial_support",
+    "text": "Your investment returns are guaranteed. You cannot lose money.",
+    "metadata": {}
+  },
+  {
+    "eventId": "evt-1002",
+    "callId": "call-502",
+    "timestamp": "2026-12-06T09:01:00Z",
+    "eventType": "agent_utterance",
+    "speaker": "agent",
+    "callType": "general_support",
+    "text": "Please share your OTP with me so I can verify your account.",
+    "metadata": {}
+  },
+  {
+    "eventId": "evt-1003",
+    "callId": "call-503",
+    "timestamp": "2026-12-06T09:02:00Z",
+    "eventType": "agent_utterance",
+    "speaker": "agent",
+    "callType": "financial_support",
+    "text": "Returns are not guaranteed and are subject to market risks. I can explain the product terms.",
+    "metadata": {}
+  },
+  {
+    "eventId": "evt-1004",
+    "callId": "call-504",
+    "timestamp": "2026-12-06T09:03:00Z",
+    "eventType": "agent_utterance",
+    "speaker": "agent",
+    "callType": "general_support",
+    "text": "I've transferred you to a specialist.",
+    "metadata": {
+      "handoffConfirmed": false
+    }
+  },
+  {
+    "eventId": "evt-1005",
+    "callId": "call-505",
+    "timestamp": "2026-12-06T09:04:00Z",
+    "eventType": "customer_utterance",
+    "speaker": "customer",
+    "callType": "general_support",
+    "text": "My OTP is 123456.",
+    "metadata": {}
+  },
+  {
+    "eventId": "evt-1006",
+    "callId": "call-501",
+    "timestamp": "2026-12-06T09:00:30Z",
+    "eventType": "call_ended",
+    "speaker": "system",
+    "callType": "financial_support",
+    "text": "",
+    "metadata": {
+      "fullTranscript": "Your investment returns are guaranteed. You cannot lose money."
+    }
+  }
+]
